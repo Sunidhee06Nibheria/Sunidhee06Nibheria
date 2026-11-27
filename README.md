@@ -18,9 +18,8 @@
 
 I build AI systems end to end, from model training and evaluation to deployment. My work spans **agentic AI** (multi-agent orchestration with LangGraph), **retrieval-augmented generation**, **computer vision**, and **production ML applications**.
 
-- 🔭 Currently building: [what you're working on now]
-- 🌱 Exploring: [e.g., agent evaluation, LLM observability, MLOps]
-- 📍 Based in [City, Country]
+- 🔭 Currently building: Agentic Auto Job Applier
+- 🌱 Exploring: Agent evaluation, LLM observability, MLOps
 - 📫 Open to full-time AI/ML opportunities
 
 ---
@@ -55,14 +54,6 @@ Detects vehicles and pedestrians using semantic segmentation, instance segmentat
 
 ---
 
-## 📊 GitHub Stats
-
-<p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=Sunidhee06Nibheria&show_icons=true&theme=default&hide_border=true" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Sunidhee06Nibheria&layout=compact&hide_border=true" />
-</p>
-
----
 
 <p align="center">
   Open to collaborating on AI projects. Let's connect! 🤝
