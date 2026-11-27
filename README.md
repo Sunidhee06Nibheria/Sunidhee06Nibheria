@@ -1,6 +1,6 @@
 ## Hi there 👋
 
-<h1 align="center">Hi, I'm [Your Full Name] 👋</h1>
+<h1 align="center">Hi, I'm Sunidhee Nibheria 👋</h1>
 
 <p align="center">
   <b>AI/ML Engineer</b> · Agentic AI · RAG Systems · Computer Vision
