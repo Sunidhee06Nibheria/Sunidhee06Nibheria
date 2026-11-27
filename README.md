@@ -27,15 +27,15 @@ I build AI systems end to end, from model training and evaluation to deployment.
 
 ### 🤖 [AI Resume & Interview Coach](https://github.com/Sunidhee06Nibheria/Ai-Resume-Interview-coach)
 Agentic AI platform that optimizes resumes, improves ATS scores, identifies skill gaps, and prepares candidates for technical interviews.
-**Stack:** Python · Gemini · LangGraph · RAG | [Live Demo](#)
+**Stack:** Python · Gemini · LangGraph · RAG 
 
 ### 🔎 [Startup Research Assistant](https://github.com/Sunidhee06Nibheria/Startup-Research-Assistant)
 Business intelligence platform that analyzes startup ideas using 6 specialized AI agents, LangGraph orchestration, RAG-based knowledge retrieval, and real-time web search.
-**Stack:** Python · LangGraph · RAG · Web Search | [Live Demo](#)
+**Stack:** Python · LangGraph · RAG · Web Search 
 
 ### 🚗 [AutoIQ AI](https://github.com/Sunidhee06Nibheria/AutoIQ-AI)
 SaaS application that forecasts used-vehicle resale value using machine learning with explainable predictions.
-**Stack:** XGBoost · Scikit-Learn · TypeScript | [Live Demo](#)
+**Stack:** XGBoost · Scikit-Learn · TypeScript  
 
 ### 🛣️ [Obstacle Detection for Autonomous Driving](https://github.com/Sunidhee06Nibheria/Obstacle-Detection-for-Autonomous-Driving-Using-he-Waymo-Open-Dataset)
 Detects vehicles and pedestrians using semantic segmentation, instance segmentation, and transformer-based models trained on the Waymo Open Dataset.
